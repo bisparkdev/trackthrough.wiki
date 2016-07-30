@@ -3,6 +3,6 @@ Welcome to the trackthrough wiki!
 
 
 - Doing away with PEAR/Flexy templates
-- Replacing existing javascripts
-- migrating to modern PHP MVC frameworks
-- database  cleanup
+- Replacing existing javascripts; responsive ui
+- Migrating to modern PHP MVC frameworks
+- Database/query  cleanup
